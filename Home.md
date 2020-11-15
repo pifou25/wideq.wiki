@@ -8,6 +8,19 @@ Here is how-to generate pdoc3 auto-generated doc:
 
 and
 
-`podc --html wideq`
+`pdoc --html wideq`
 
 see https://pdoc3.github.io/pdoc/
+
+## sync with upstreeam
+
+see https://docs.github.com/en/free-pro-team@latest/github/collaborating-with-issues-and-pull-requests/syncing-a-fork
+
+merge upstream/master into my local docs branch:
+
+```
+git fetch upstream
+git checkout docs
+git merge upstream/master
+```
+then generate doc again, commit and push.
