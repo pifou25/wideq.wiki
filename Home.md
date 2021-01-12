@@ -1,5 +1,9 @@
 # Welcome to the wideq wiki!
 
+Please note, this lib is actually for lgthinq v1 API only. see https://github.com/tinkerborg/thinq2-python for thinq2 API devices.
+
+## Generated Documentation
+
 see https://pifou25.github.io/wideq/ for auto generated pdoc !
 
 Here is how-to generate pdoc3 auto-generated doc:
