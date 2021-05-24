@@ -2,6 +2,12 @@
 
 Please note, this lib is actually for lgthinq v1 API only. see https://github.com/tinkerborg/thinq2-python for thinq2 API devices.
 
+Also check this fork: https://github.com/tinkerborg/wideq/tree/api2 (branch api2) and https://github.com/ollo69/wideq/tree/ha-smartthinq-sensor (branch ha-smartthinq-sensor)
+
+And, Homebridge plugin: https://github.com/NorDroN/homebridge-wideq
+
+and also, JS port of wideq lib https://github.com/NorDroN/wideq-js
+
 ## Generated Documentation
 
 see https://pifou25.github.io/wideq/ for auto generated pdoc !
