@@ -8,7 +8,7 @@ And, Homebridge plugin: https://github.com/NorDroN/homebridge-wideq
 
 and also, JS port of wideq lib https://github.com/NorDroN/wideq-js
 
-And now, Domoticz LgThinq plugin, for V2 LG API only: https://github.com/majki09/domoticz_lg_thinq_plugin
+And now, Domoticz LgThinq plugin, for V2 LG API only: https://github.com/majki09/domoticz_lg_thinq_plugin using this wideq version: https://github.com/no2chem/wideq
 
 ## Generated Documentation
 
